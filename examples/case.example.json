@@ -1,0 +1,15 @@
+{
+  "case_id": "demo-two-column-01",
+  "input": {
+    "pdf": "sample_two_column.pdf"
+  },
+  "output_contract": {
+    "fields": [
+      "title",
+      "authors",
+      "sections",
+      "tables",
+      "page_count"
+    ]
+  }
+}

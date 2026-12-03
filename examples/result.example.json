@@ -1,0 +1,540 @@
+{
+  "case_id": "demo-two-column",
+  "status": "success",
+  "input": {
+    "file": "sample_two_column.pdf",
+    "path": "samples/sample_two_column.pdf",
+    "sha256": "c100e8bce97b4d9e673232efea7087df2961395b893ef76fcff905a715be4f87",
+    "bytes": 1737,
+    "pages": 1
+  },
+  "result": {
+    "meta": {
+      "title": "Reading Order in Two-Column Articles",
+      "authors": [
+        "A. Author, B. Author"
+      ],
+      "abstract": "",
+      "keywords": [],
+      "language": "en",
+      "page_count": 1,
+      "columns": 2,
+      "body_font_size": 10.0,
+      "sha256": "c100e8bce97b4d9e673232efea7087df2961395b893ef76fcff905a715be4f87"
+    },
+    "sections": [
+      {
+        "id": "s1",
+        "level": 1,
+        "number": "",
+        "title": "Reading Order in Two-Column Articles",
+        "heading": "Reading Order in Two-Column Articles",
+        "page": 1,
+        "block_order": 1,
+        "end_block_order": 7,
+        "bbox": [
+          150.0,
+          47.2,
+          408.7,
+          63.2
+        ],
+        "chars": 523,
+        "children": []
+      }
+    ],
+    "outline": "## Reading Order in Two-Column Articles (p.1)",
+    "tables": [
+      {
+        "table_id": "p1-t1",
+        "page": 1,
+        "pages": [
+          1
+        ],
+        "bbox": [
+          60.0,
+          210.0,
+          290.0,
+          274.0
+        ],
+        "n_rows": 4,
+        "n_cols": 3,
+        "header_rows": 1,
+        "method": "ruled",
+        "confidence": 0.92,
+        "caption": "Table 1: Measured latency of three parsers",
+        "label": "1",
+        "notes": [],
+        "cells": [
+          {
+            "r": 0,
+            "c": 0,
+            "text": "Parser",
+            "is_header": true,
+            "bbox": [
+              60.0,
+              210.0,
+              160.0,
+              226.0
+            ]
+          },
+          {
+            "r": 0,
+            "c": 1,
+            "text": "Time",
+            "is_header": true,
+            "bbox": [
+              160.0,
+              210.0,
+              230.0,
+              226.0
+            ]
+          },
+          {
+            "r": 0,
+            "c": 2,
+            "text": "Order",
+            "is_header": true,
+            "bbox": [
+              230.0,
+              210.0,
+              290.0,
+              226.0
+            ]
+          },
+          {
+            "r": 1,
+            "c": 0,
+            "text": "flat",
+            "bbox": [
+              60.0,
+              226.0,
+              160.0,
+              242.0
+            ]
+          },
+          {
+            "r": 1,
+            "c": 1,
+            "text": "12.1",
+            "bbox": [
+              160.0,
+              226.0,
+              230.0,
+              242.0
+            ]
+          },
+          {
+            "r": 1,
+            "c": 2,
+            "text": "no",
+            "bbox": [
+              230.0,
+              226.0,
+              290.0,
+              242.0
+            ]
+          },
+          {
+            "r": 2,
+            "c": 0,
+            "text": "zone",
+            "bbox": [
+              60.0,
+              242.0,
+              160.0,
+              258.0
+            ]
+          },
+          {
+            "r": 2,
+            "c": 1,
+            "text": "3.4",
+            "bbox": [
+              160.0,
+              242.0,
+              230.0,
+              258.0
+            ]
+          },
+          {
+            "r": 2,
+            "c": 2,
+            "text": "yes",
+            "bbox": [
+              230.0,
+              242.0,
+              290.0,
+              258.0
+            ]
+          },
+          {
+            "r": 3,
+            "c": 0,
+            "text": "hybrid",
+            "bbox": [
+              60.0,
+              258.0,
+              160.0,
+              274.0
+            ]
+          },
+          {
+            "r": 3,
+            "c": 1,
+            "text": "2.9",
+            "bbox": [
+              160.0,
+              258.0,
+              230.0,
+              274.0
+            ]
+          },
+          {
+            "r": 3,
+            "c": 2,
+            "text": "yes",
+            "bbox": [
+              230.0,
+              258.0,
+              290.0,
+              274.0
+            ]
+          }
+        ],
+        "markdown": "| Parser | Time | Order |\n| --- | --- | --- |\n| flat | 12.1 | no |\n| zone | 3.4 | yes |\n| hybrid | 2.9 | yes |"
+      }
+    ],
+    "formulas": [],
+    "figures": [],
+    "references": [],
+    "text": "Preprint submitted to Elsevier\n\nReading Order in Two-Column Articles\n\nA. Author, B. Author\n\nInterleaving is the commonest failure a parser shows on a two-column page: read in y order it alternates between columns and produces sentences the paper never contained. The fix is to cut the page at full-width elements and read each zone column by column, from left to right.\n\nTable 1: Measured latency of three parsers\n\nParser \t Time \t Order\nflat \t 12.1 \t no\nzone \t 3.4 \t yes\nhybrid \t 2.9 \t yes\n\nA second paragraph in the left column resumes after the table and runs on.\n\nOn the right-hand side the text s … (truncated for the example)",
+    "markdown": "# Reading Order in Two-Column Articles\n\n*A. Author, B. Author*\n\nPreprint submitted to Elsevier\n\nA. Author, B. Author\n\nInterleaving is the commonest failure a parser shows on a two-column page: read in y order it alternates between columns and produces sentences the paper never contained. The fix is to cut the page at full-width elements and read each zone column by column, from left to right.\n\n*Ta … (truncated)",
+    "evidence": [
+      {
+        "kind": "section",
+        "page": 1,
+        "bbox": [
+          150.0,
+          47.2,
+          408.7,
+          63.2
+        ],
+        "quote": "Reading Order in Two-Column Articles",
+        "section_id": "s1"
+      },
+      {
+        "kind": "table",
+        "page": 1,
+        "bbox": [
+          60.0,
+          210.0,
+          290.0,
+          274.0
+        ],
+        "quote": "Table 1: Measured latency of three parsers",
+        "table_id": "p1-t1"
+      }
+    ],
+    "coverage": {
+      "verdict": "ok",
+      "pages": 1,
+      "pages_without_text": [],
+      "words": 146,
+      "chars": 686,
+      "orphan_glyphs": 0,
+      "orphan_ratio": 0.0,
+      "findings": [],
+      "page_detail": [
+        {
+          "page": 1,
+          "method": "builtin",
+          "words": 146,
+          "chars": 686,
+          "blocks": 10,
+          "chars_in_blocks": 838,
+          "orphan_glyphs": 0,
+          "ledger": {
+            "decoded": 686,
+            "emitted": 686,
+            "ratio": 1.0
+          },
+          "flags": []
+        }
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "kind": "section",
+      "page": 1,
+      "bbox": [
+        150.0,
+        47.2,
+        408.7,
+        63.2
+      ],
+      "quote": "Reading Order in Two-Column Articles",
+      "section_id": "s1"
+    },
+    {
+      "kind": "table",
+      "page": 1,
+      "bbox": [
+        60.0,
+        210.0,
+        290.0,
+        274.0
+      ],
+      "quote": "Table 1: Measured latency of three parsers",
+      "table_id": "p1-t1"
+    }
+  ],
+  "uncertainty": [
+    {
+      "item": "backend",
+      "issue": "pymupdf: ModuleNotFoundError: No module named 'fitz'",
+      "handling": "next backend in the chain was used"
+    },
+    {
+      "item": "backend",
+      "issue": "pdfplumber: ModuleNotFoundError: No module named 'pdfplumber'",
+      "handling": "next backend in the chain was used"
+    },
+    {
+      "item": "backend",
+      "issue": "poppler: PDFError: pdftotext not installed",
+      "handling": "next backend in the chain was used"
+    }
+  ],
+  "answers": [],
+  "run": {
+    "tool": "litparse",
+    "version": "1.0.0",
+    "backend": "builtin",
+    "python": "3.12.9",
+    "elapsed_s": 0.056,
+    "started_epoch": 0.0,
+    "options": {
+      "prefer": null,
+      "ocr": "auto",
+      "ocr_lang": "eng",
+      "max_pages": null,
+      "tables": true
+    },
+    "warnings": [
+      "pymupdf: ModuleNotFoundError: No module named 'fitz'",
+      "pdfplumber: ModuleNotFoundError: No module named 'pdfplumber'",
+      "poppler: PDFError: pdftotext not installed"
+    ],
+    "ocr": [],
+    "error": "",
+    "note": "EXAMPLE OUTPUT, trimmed; timings from a local run of samples/sample_two_column.pdf"
+  },
+  "changes": [
+    {
+      "at": "2026-12-03T19:19:36",
+      "event": "parse",
+      "detail": "builtin backend, 1 pages, status=success"
+    }
+  ],
+  "contract": {
+    "requested": {
+      "fields": [
+        "title",
+        "authors",
+        "sections",
+        "tables",
+        "page_count"
+      ]
+    },
+    "fields": {
+      "title": "Reading Order in Two-Column Articles",
+      "authors": [
+        "A. Author, B. Author"
+      ],
+      "sections": [
+        {
+          "id": "s1",
+          "level": 1,
+          "number": "",
+          "title": "Reading Order in Two-Column Articles",
+          "heading": "Reading Order in Two-Column Articles",
+          "page": 1,
+          "block_order": 1,
+          "end_block_order": 7,
+          "bbox": [
+            150.0,
+            47.2,
+            408.7,
+            63.2
+          ],
+          "chars": 523,
+          "children": []
+        }
+      ],
+      "tables": [
+        {
+          "table_id": "p1-t1",
+          "page": 1,
+          "pages": [
+            1
+          ],
+          "bbox": [
+            60.0,
+            210.0,
+            290.0,
+            274.0
+          ],
+          "n_rows": 4,
+          "n_cols": 3,
+          "header_rows": 1,
+          "method": "ruled",
+          "confidence": 0.92,
+          "caption": "Table 1: Measured latency of three parsers",
+          "label": "1",
+          "notes": [],
+          "cells": [
+            {
+              "r": 0,
+              "c": 0,
+              "text": "Parser",
+              "is_header": true,
+              "bbox": [
+                60.0,
+                210.0,
+                160.0,
+                226.0
+              ]
+            },
+            {
+              "r": 0,
+              "c": 1,
+              "text": "Time",
+              "is_header": true,
+              "bbox": [
+                160.0,
+                210.0,
+                230.0,
+                226.0
+              ]
+            },
+            {
+              "r": 0,
+              "c": 2,
+              "text": "Order",
+              "is_header": true,
+              "bbox": [
+                230.0,
+                210.0,
+                290.0,
+                226.0
+              ]
+            },
+            {
+              "r": 1,
+              "c": 0,
+              "text": "flat",
+              "bbox": [
+                60.0,
+                226.0,
+                160.0,
+                242.0
+              ]
+            },
+            {
+              "r": 1,
+              "c": 1,
+              "text": "12.1",
+              "bbox": [
+                160.0,
+                226.0,
+                230.0,
+                242.0
+              ]
+            },
+            {
+              "r": 1,
+              "c": 2,
+              "text": "no",
+              "bbox": [
+                230.0,
+                226.0,
+                290.0,
+                242.0
+              ]
+            },
+            {
+              "r": 2,
+              "c": 0,
+              "text": "zone",
+              "bbox": [
+                60.0,
+                242.0,
+                160.0,
+                258.0
+              ]
+            },
+            {
+              "r": 2,
+              "c": 1,
+              "text": "3.4",
+              "bbox": [
+                160.0,
+                242.0,
+                230.0,
+                258.0
+              ]
+            },
+            {
+              "r": 2,
+              "c": 2,
+              "text": "yes",
+              "bbox": [
+                230.0,
+                242.0,
+                290.0,
+                258.0
+              ]
+            },
+            {
+              "r": 3,
+              "c": 0,
+              "text": "hybrid",
+              "bbox": [
+                60.0,
+                258.0,
+                160.0,
+                274.0
+              ]
+            },
+            {
+              "r": 3,
+              "c": 1,
+              "text": "2.9",
+              "bbox": [
+                160.0,
+                258.0,
+                230.0,
+                274.0
+              ]
+            },
+            {
+              "r": 3,
+              "c": 2,
+              "text": "yes",
+              "bbox": [
+                230.0,
+                258.0,
+                290.0,
+                274.0
+              ]
+            }
+          ],
+          "markdown": "| Parser | Time | Order |\n| --- | --- | --- |\n| flat | 12.1 | no |\n| zone | 3.4 | yes |\n| hybrid | 2.9 | yes |"
+        }
+      ],
+      "page_count": 1
+    },
+    "unresolved": []
+  }
+}

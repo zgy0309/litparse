@@ -1,0 +1,123 @@
+{
+  "sample_single_column.pdf": {
+    "reading_order": [
+      "1 Introduction",
+      "This paper studies how a document parser keeps",
+      "page-anchored evidence while restoring the reading",
+      "order of a multi-column page. The method",
+      "separates glyph geometry from typographic intent.",
+      "2 Method",
+      "The parser rebuilds columns from aligned glyph",
+      "edges rather than whitespace alone, which keeps",
+      "ragged text inside a single column."
+    ],
+    "columns": 1,
+    "headings": [
+      "1 Introduction",
+      "2 Method"
+    ]
+  },
+  "sample_two_column.pdf": {
+    "reading_order": [
+      "Reading Order in Two-Column Articles",
+      "A. Author, B. Author",
+      "Interleaving is the commonest failure a",
+      "parser shows on a two-column page: read",
+      "in y order it alternates between columns",
+      "and produces sentences the paper never",
+      "contained. The fix is to cut the page at",
+      "full-width elements and read each zone",
+      "column by column, from left to right.",
+      "Table 1: Measured latency of three parsers",
+      "Parser",
+      "Time",
+      "Order",
+      "flat",
+      "12.1",
+      "no",
+      "zone",
+      "3.4",
+      "yes",
+      "hybrid",
+      "2.9",
+      "yes",
+      "A second paragraph in the left column",
+      "resumes after the table and runs on.",
+      "On the right-hand side the text starts",
+      "again at the top of the column and must",
+      "not be interleaved with the left column.",
+      "Measuring reading order needs a gold",
+      "sequence, which is why this corpus ships",
+      "one for every sample it contains.",
+      "1 Footnote: funding was provided by the parsing fund."
+    ],
+    "columns": 2,
+    "headings": [],
+    "tables": [
+      [
+        [
+          "Parser",
+          "Time",
+          "Order"
+        ],
+        [
+          "flat",
+          "12.1",
+          "no"
+        ],
+        [
+          "zone",
+          "3.4",
+          "yes"
+        ],
+        [
+          "hybrid",
+          "2.9",
+          "yes"
+        ]
+      ]
+    ]
+  },
+  "sample_cjk.pdf": {
+    "reading_order": [
+      "文献文档解析方法研究",
+      "本文提出了一种双栏阅读顺序恢复方法。",
+      "该方法以字形几何为依据，而非依赖空白间隙。"
+    ],
+    "columns": 1,
+    "headings": []
+  },
+  "sample_structure.pdf": {
+    "reading_order": [
+      "Structure and Numbers in a Paper",
+      "C. Author, D. Author",
+      "Abstract",
+      "We test whether a parser can recover headings, equations and",
+      "references without losing their numbering or their page.",
+      "Keywords: parsing, layout, evaluation",
+      "1 Introduction",
+      "Papers carry structure in their typography: a heading is larger,",
+      "an equation is isolated, a reference is numbered. Recovering that",
+      "structure is what separates reading from dumping characters.",
+      "1.1 Scope",
+      "We limit the study to born-digital two-column and single-column",
+      "articles published between 2015 and 2024.",
+      "R = P / (1 + k T)",
+      "(1)",
+      "2 Method",
+      "Each page is segmented into columns, then into zones at full-width",
+      "elements, and each zone is read column by column.",
+      "References",
+      "[1] Author A. Reading order in two-column articles. J. Parsing, 2020.",
+      "[2] Author B. Table structure recovery. Proc. DocEng, 2021."
+    ],
+    "columns": 1,
+    "headings": [
+      "1 Introduction",
+      "1.1 Scope",
+      "2 Method"
+    ],
+    "formulas": 1,
+    "references": 2
+  }
+}

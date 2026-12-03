@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "litparse"
+version = "1.0.0"
+description = "Page-anchored, dependency-free parsing of scientific PDFs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["pdf", "layout-analysis", "reading-order", "tables", "science"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Text Processing",
+]
+
+[project.optional-dependencies]
+fast = ["pymupdf>=1.24"]
+plumber = ["pdfplumber>=0.11"]
+
+[project.scripts]
+litparse = "litparse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
