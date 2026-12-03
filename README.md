@@ -149,7 +149,8 @@ src/litparse/
 references/           algorithm notes, schema, failure modes, benchmark method
 examples/             minimal call, example case.json, trimmed example result
 samples/              generated corpus + gold.json (regenerate with tools/)
-tools/                pdfwriter.py, make_corpus.py, benchmark.py
+tools/                pdfwriter.py, make_corpus.py, benchmark.py,
+                      gh_push.py, gh_verify.py (publish + verify without git)
 tests/                47 tests: layout, tables, structure, reader, pipeline, contract
 ```
 

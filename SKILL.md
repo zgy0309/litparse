@@ -191,6 +191,8 @@ src/litparse/             the parser (model, pdfread, backends, layout, tables,
 references/               algorithm notes, output schema, failure modes, benchmark
 examples/                 minimal call, example case.json, trimmed example result
 samples/                  generated corpus + gold reading order
-tools/                    corpus generator, PDF writer, benchmark
+tools/                    corpus generator, PDF writer, benchmark,
+                          gh_push.py + gh_verify.py (publish and verify the repo
+                          without a git binary — REST only)
 tests/                    unit + end-to-end tests
 ```
