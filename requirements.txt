@@ -1,0 +1,10 @@
+# No third-party packages are required — litparse runs on the Python standard
+# library alone (its own PDF reader included).
+#
+# Optional extras, used only when the image already has them; the parser falls
+# back to the builtin reader when they are absent:
+#
+#   pymupdf        faster extraction with glyph boxes + drawings
+#   pdfplumber     alternative char-level extraction
+#   poppler-utils  pdftotext / pdftoppm (page rendering for OCR)
+#   pytesseract    OCR for pages with no text layer
